@@ -95,15 +95,15 @@ const translations = {
     },
     weAre: {
       eyebrow: "We are Carnot Research",
-      heading: "Everything About Us",
+      heading: "Our Approach to AI",
       desc: "We build practical AI systems for mission-critical environments where reliability, adaptability, and data control are non-negotiable.",
       accuracy: "Accuracy & Trust",
       accuracyDesc:
-        "We build AI systems that prioritize correctness over convenience. Our solutions are designed with guardrails, domain adaptation, and verifiable outputs, ensuring reliability in high-stakes environments.",
+        "We prioritise accuracy, reliability and verifiable outputs. Our solutions are designed with guardrails, domain adaptation, and verifiable outputs, ensuring reliability in high-stakes environments.",
       adaptive: "Adaptive & Customizable Systems",
       adaptiveDesc:
         "Every organization is different. Your AI system should be too. We design highly customizable, domain-specific systems that evolve with your needs across industries and use cases.",
-      secure: "Secure & Real-World Ready Systems",
+      secure: "Secure AI for Real-World Deployment",
       secureDesc:
         "Real-world environments are unpredictable. Your AI system should be designed for them. We build secure, on-premise systems that ensure full data control and perform reliably even in low-connectivity and high-risk conditions.",
     },
@@ -116,7 +116,7 @@ const translations = {
       problems: [
         {
           title: "Connectivity & infrastructure gaps",
-          desc: "AI fails in remote or air-gapped areas, where internet isn't available.",
+          desc: "Cloud-dependent AI systems face limitations in remote and air-gapped environments.",
         },
         {
           title: "Data security & sovereignty risks",
@@ -124,17 +124,17 @@ const translations = {
         },
         {
           title: "Generic AI lacks real-world depth",
-          desc: "Standard AI ignores your specific domain and local context.",
+          desc: "General-purpose AI models often lack specialised domain knowledge.",
         },
         {
           title: "Wasted time, slower decisions",
-          desc: "Searching fragmented systems delays critical work.",
+          desc: "Searching across disconnected information systems slows decision-making.",
         },
       ],
       sectors: [
         {
           title: "Defense & Security",
-          orgs: "Armed Forces, Paramilitary, Defense Units",
+          orgs: "Armed forces, paramilitary forces and defence agencies",
           useCases: ["Mission Operations", "Situational Awareness"],
         },
         {
@@ -144,7 +144,7 @@ const translations = {
         },
         {
           title: "Government & Public Sector",
-          orgs: "Central/State Govts, PSUs, Municipalities",
+          orgs: "Central and state governments, PSUs, Municipalities",
           useCases: ["Policy & Compliance", "Citizen Services"],
         },
         {
@@ -158,7 +158,7 @@ const translations = {
           useCases: ["Knowledge Access", "Learning & Administration"],
         },
         {
-          title: "Enterprises & Industry",
+          title: "Enterprises and industrial sectors",
           orgs: "Manufacturing, Logistics, Banking, Healthcare & More",
           useCases: ["Process Automation", "Knowledge Management"],
         },
@@ -167,10 +167,10 @@ const translations = {
     showcase: {
       heading: "Meet icarKno™",
       subheading:
-        "icarKno™ facilitates institutional Knowledge to be leveraged while ensuring privacy, security and reliability.",
+        "icarKno™ makes institutional knowledge accessible and actionable.",
       eyebrow: "Featured Product",
       tagline: "Your institutional knowledge: searchable, citable, secure.",
-      desc: "Deploy a conversational AI that knows everything in your organization. Policies, reports, manuals, scanned documents. Ask in plain language, get answers with exact source citations. Runs 100% on your own servers, with no internet required and no data leaving your environment.",
+      desc: "Access institutional knowledge through a conversational AI platform grounded in internal data. Ask in plain language, get answers with exact source citations. Runs 100% on your own servers, with no internet required and no data leaving your environment.",
       features: [
         "Multimodal ingestion",
         "RAG with verifiable source citations",
@@ -208,7 +208,7 @@ const translations = {
     solutions: {
       eyebrow: "What We Build",
       heading: "Deployable AI Systems",
-      desc: "Our products are just three examples of what we build. Carnot Research creates deployable AI systems across multiple domains, for organizations that need something built from the ground up.",
+      desc: "Beyond our flagship products, we develop purpose-built AI systems.",
       viewAll: "View all solutions",
       capabilities: [
         {
@@ -225,11 +225,11 @@ const translations = {
         },
         {
           title: "Indoor Navigation AI",
-          desc: "Transform complex indoor environments into intelligent navigable spaces using AI-powered localization, contextual guidance, and real-time navigation assistance.",
+          desc: "AI-powered indoor positioning, localisation and contextual navigation.",
         },
         {
-          title: "Multilingual Sovereign RAG platform",
-          desc: "Secure, domain-aware RAG platform supporting 22+ Indian languages with offline intelligence, multilingual reasoning, and sovereign knowledge retrieval across enterprise and mission-critical environments.",
+          title: "Multilingual RAG platform",
+          desc: "Secure, domain-aware RAG platform supporting 22+ Indian languages with offline intelligence, multilingual reasoning, and secure knowledge retrieval within organisation-controlled infrastructure.",
         },
         {
           title: "Sports & Performance AI",
@@ -250,19 +250,19 @@ const translations = {
       para1:
         "Carnot Research was founded by IIT Delhi professors and scientists who saw a critical gap: India's government, defense, and enterprise organizations needed AI that worked entirely inside their own walls: secure, offline, and fully under their control.",
       para2:
-        "We don't just advise. We build and ship. Our products are operational today: icarKno™ runs inside government networks, BharGati™ AI coaches elite athletes, and SAATHI guides Delhi commuters in 22+ languages.",
+        "We don't just advise. We build and ship. Our products are operational today: icarKno™ runs inside government networks, BharGati™ supports coaches and athletes with movement and performance analysis, and SAATHI guides Delhi commuters in 22+ languages.",
       pillars: [
         {
           title: "Research-Led Development",
-          desc: "Every product originates from peer-reviewed research at IIT Delhi labs.",
+          desc: "Product development draws on research and engineering expertise from the IIT Delhi ecosystem.",
         },
         {
-          title: "Algorithmic-Level Solutions",
-          desc: "We engineer at the algorithm layer, not prompt wrappers or API glue.",
+          title: "Algorithm-level engineering",
+          desc: "Expertise across model development, algorithm design, inference optimisation and system architecture.",
         },
         {
           title: "Patented Innovations",
-          desc: "Proprietary IP underpins our systems, delivering defensible technical moats.",
+          desc: "Proprietary intellectual property underpins our technological differentiation.",
         },
       ],
       meetTeam: "Meet the team",
@@ -378,17 +378,17 @@ const translations = {
     onPremAIPage: {
       hero: {
         badge: "Secure Deployment",
-        heading1: "On-Premise &",
+        heading1: "On-Premises &",
         headingAccent: "Offline AI",
-        desc: "Fully sovereign AI systems for data-sensitive, regulated, and mission-critical environments. Zero cloud dependency, complete infrastructure control, and compliance-ready by design.",
+        desc: "Systems designed to support data and operational sovereignty in data-sensitive, regulated, and mission-critical environments. Zero cloud dependency and complete infrastructure control.",
         discussBtn: "Discuss This Solution",
         viewAllBtn: "View All Solutions",
       },
       drivers: {
         eyebrow: "The Problem",
         heading: "Why organizations move to on-premise AI",
-        desc: "As AI adoption grows, cloud-based systems create critical gaps in security, compliance, and control.",
-        outro: "On-premise AI deployment keeps your intelligence within your perimeter, completely under your control.",
+        desc: "As AI adoption grows, cloud-dependent AI may introduce security, compliance and operational constraints.",
+        outro: "On-premises AI deployment keeps your systems within your perimeter, with control over models, data, access policies and infrastructure.",
         items: [
           { title: "Data Sovereignty Requirements", desc: "Sensitive information must stay within controlled infrastructure with no exposure to third-party systems." },
           { title: "Regulatory & Compliance Mandates", desc: "Industries like defense, finance, and government need strict access rules and comprehensive audit trails." },
@@ -399,13 +399,13 @@ const translations = {
       },
       capabilities: {
         eyebrow: "Our Approach",
-        heading: "On-premise AI capabilities",
-        desc: "Secure, modular AI infrastructure that works reliably without outside connectivity or support.",
+        heading: "On-premises AI capabilities",
+        desc: "Secure, modular AI infrastructure that works reliably without external network connectivity.",
         items: [
           { title: "Offline LLM Deployment", desc: "Deploy and run large language models entirely within internal systems, without internet access." },
           { title: "Multimodal AI Systems", desc: "Process text, voice, and visual input in fully secure, on-premise settings." },
-          { title: "Containerized Architecture", desc: "Secure deployment with containerization for isolation, portability, and reproducibility." },
-          { title: "Custom Model Fine-Tuning", desc: "AI models tailored to fit specific operational workflows, domain vocabulary, and compliance needs." },
+          { title: "Containerized Architecture", desc: "Containerised architecture supporting portability and controlled isolation." },
+          { title: "Custom Model Fine-Tuning", desc: "Domain adaptation aligned with operational workflows and requirements." },
           { title: "Scalable Infrastructure", desc: "Support from edge devices to enterprise servers and clustered environments." },
         ],
       },
@@ -434,7 +434,7 @@ const translations = {
       applications: {
         eyebrow: "Applications",
         heading: "Real-world use cases",
-        desc: "On-premise AI systems are already supporting mission-critical workflows across sectors.",
+        desc: "On-premises AI systems are already supporting mission-critical workflows across sectors.",
         items: [
           "Secure document intelligence and search",
           "Sensitive data analysis and classification",
@@ -449,8 +449,8 @@ const translations = {
         items: [
           { stat: "100%", label: "Data stays on-premise" },
           { stat: "Zero", label: "Cloud dependency" },
-          { stat: "Air-gap", label: "Compatible deployments" },
-          { stat: "Full", label: "Regulatory compliance" },
+          { stat: "Air-gap", label: "Air-gapped deployment support" },
+          { stat: "✓", label: "Deployment aligned with applicable regulatory requirements" },
           { stat: "✓", label: "Controlled AI within security frameworks" },
         ],
       },
@@ -461,7 +461,7 @@ const translations = {
           { q: "What hardware is needed for on-prem AI deployment?", a: "Hardware needs depend on the model size, inference load, and operational complexity. Deployments can range from high-performance GPU servers in enterprise data centers to optimized edge devices for local processing." },
           { q: "Is on-prem AI more secure than cloud AI?", a: "On-premise AI offers more control over infrastructure, access policies, and data management. By keeping data within internal networks and implementing strict role-based access controls, organizations can lower exposure risks and better meet regulatory requirements." },
           { q: "Can on-prem AI scale across multiple departments?", a: "Yes. On-prem AI systems can be set up for distributed deployment across departments, facilities, or regional offices with centralized governance and security standards." },
-          { q: "How does on-prem AI ensure compliance?", a: "Compliance is upheld through role-based access control, audit logging, encrypted data pipelines, and network isolation. These measures help organizations meet regulatory requirements while maintaining transparency in AI operations." },
+          { q: "How does on-prem AI support compliance?", a: "On-premises AI supports compliance through access controls, audit logging and data protection. These measures help organizations meet applicable regulatory requirements while maintaining transparency in AI operations." },
         ],
       },
     },
@@ -537,8 +537,8 @@ const translations = {
     solutionsPage: {
       hero: {
         badge: "Solutions",
-        heading: "Enterprise AI Solutions for Secure, Scalable, Real-World Impact",
-        desc: "We design and implement artificial intelligence solutions tailored for businesses, government organizations, and high-performance settings. Our solutions range from secure knowledge systems to specific AI applications. We turn complex data into reliable, actionable insights.",
+        heading: "Enterprise AI solutions built for secure deployment",
+        desc: "We design and implement artificial intelligence solutions tailored for businesses, government organizations, and specialised operational environments. Our solutions range from secure knowledge systems to domain-specific AI applications. We turn complex data into reliable, actionable insights.",
         talkBtn: "Talk to our team",
         exploreBtn: "Explore solutions",
       },
@@ -548,7 +548,7 @@ const translations = {
         outro: "Our AI solutions are designed specifically to tackle these structural challenges.",
         items: [
           { title: "Fragmented Knowledge and Data Silos", description: "Important information is often spread across documents, systems, and departments. This makes decision-making slow and inconsistent." },
-          { title: "AI Hallucinations and Trust Gaps", description: "Generic AI models produce responses without backing from verified data. This creates risk in high-stakes environments." },
+          { title: "AI Hallucinations and Trust Gaps", description: "Generative AI models can produce inaccurate or unsupported responses without grounding in reliable source information. This creates risk in high-stakes environments." },
           { title: "Data Security and Compliance Constraints", description: "Strict regulations and internal policies limit the use of cloud-based AI." },
           { title: "Cloud Dependency Risks", description: "Internet-reliant systems are vulnerable to outages, delays, and security issues." },
           { title: "Operational Inefficiencies", description: "Manual workflows and slow information retrieval reduce productivity and strategic flexibility." },
@@ -556,11 +556,11 @@ const translations = {
       },
       ourSolutions: {
         heading: "Our AI Solutions",
-        desc: "Solution-led deployments designed for security, reliability, and measurable outcomes.",
+        desc: "Customised AI deployments designed for security, reliability, and measurable outcomes.",
         items: [
           {
             title: "Enterprise Retrieval-Augmented Generation (RAG)",
-            description: "Accurate, governed AI responses grounded in your organization's verified data sources.",
+            description: "Source-grounded responses within governed data environments.",
             bullets: [
               "Reduces hallucinations through contextual retrieval",
               "Enables citation-backed AI outputs",
@@ -580,11 +580,11 @@ const translations = {
           },
           {
             title: "Applied AI in Sports",
-            description: "AI systems for biomechanics analysis, performance improvement, and injury risk modeling.",
+            description: "AI systems for biomechanical analysis, performance improvement, and injury risk modeling.",
             bullets: [
               "Motion and video intelligence",
               "Predictive performance analysis",
-              "Data-driven training improvement",
+              "Data-driven performance optimisation",
             ],
             cta: "Explore AI in Sports",
           },
@@ -594,27 +594,27 @@ const translations = {
         heading: "AI Capabilities & Specialized Services",
         desc: "In addition to our solution-led deployments, we provide specialized AI services that support research, customization, integration, and domain-specific intelligence development.",
         items: [
-          { name: "AI Research Consulting", desc: "Deep-tech research strategy and advisory for government and enterprise AI initiatives." },
+          { name: "AI Research Consulting", desc: "Strategic advisory and research consulting for applied AI initiatives." },
           { name: "Managed Innovation-as-a-Service", desc: "End-to-end innovation lifecycle management, from ideation to IP development." },
           { name: "Custom LLM & GenAI Development", desc: "Tailored large language models and generative AI systems for specialized domains." },
           { name: "Multimodal Data Processing", desc: "Ingestion and analysis pipelines for text, audio, video, images, and structured data." },
-          { name: "Conversational AI & Agentic Systems", desc: "Intelligent chatbots and autonomous AI agents for enterprise workflows." },
+          { name: "Conversational AI & Agentic Systems", desc: "Intelligent chatbots and tool-enabled AI agents for enterprise workflows." },
           { name: "Computer Vision Solutions", desc: "Object detection, tracking, and visual analysis systems for real-world deployments." },
           { name: "NLP & Document Intelligence", desc: "Automated document understanding, extraction, and classification at scale." },
-          { name: "Edge AI & IoT Integration", desc: "AI inference at the edge: low-latency, low-power, and fully offline-capable." },
-          { name: "Tech Skilling & Capability Building", desc: "Training programmes to upskill institutional teams on AI tools and workflows." },
+          { name: "Edge AI & IoT Integration", desc: "AI inference optimised for resource-constrained environments with low-latency and offline capability." },
+          { name: "Technical Training and Capacity Building", desc: "Build institutional expertise in AI tools and workflows." },
           { name: "R&D for Public Sector & e-Governance", desc: "Applied AI research for government modernisation, public services, and policy." },
         ],
       },
       framework: {
         heading: "Our AI Implementation Framework",
         desc: "Delivering AI successfully requires more than models; it also needs structure and governance.",
-        outro: "This structured approach makes sure AI is not just implemented but also used effectively.",
+        outro: "This structured approach helps ensure AI is not just implemented but also used effectively.",
         steps: [
-          { title: "Problem & Data Assessment", description: "We look at operational challenges, workflows, and data environments to set clear AI goals." },
-          { title: "AI Architecture & Model Design", description: "We create custom AI frameworks that fit domain needs, security requirements, and scalability targets." },
+          { title: "Problem & Data Assessment", description: "We assess operational requirements, workflows and data infrastructure to set clear AI goals." },
+          { title: "AI Architecture & Model Design", description: "We create customised AI architectures that fit domain needs, security requirements, and scalability targets." },
           { title: "Secure Deployment & Integration", description: "We deploy systems on-premise, in hybrid setups, or on private infrastructure, ensuring compliance and integration support." },
-          { title: "Monitoring, Governance & Optimization", description: "Ongoing evaluation keeps performance up, maintains transparency, and ensures long-term reliability." },
+          { title: "Monitoring, Governance & Optimization", description: "Ongoing evaluation maintains system performance, transparency, and ensures long-term reliability." },
         ],
       },
       industries: {
@@ -624,8 +624,8 @@ const translations = {
           { title: "Government and Public Sector", description: "Policy analysis, document intelligence, and citizen service systems." },
           { title: "Defense and Strategic Agencies", description: "Secure AI deployment in controlled and air-gapped environments." },
           { title: "Enterprise and Corporate Organizations", description: "Knowledge management, workflow automation, and decision support." },
-          { title: "Sports and Performance Institutions", description: "Biomechanics analysis and predictive performance systems." },
-          { title: "Research and Academic Bodies", description: "Data-driven experimentation and AI-assisted analysis." },
+          { title: "Sports and Performance Institutions", description: "Biomechanical analysis and predictive performance systems." },
+          { title: "Academic and research institutions", description: "Data-driven experimentation and AI-assisted analysis." },
         ],
       },
       faq: {
@@ -642,21 +642,21 @@ const translations = {
     productsPage: {
       hero: {
         badge: "Products",
-        heading: "Engineered Intelligence Platforms",
+        heading: "Our AI Products",
         desc: "Enterprise-grade AI systems powering intelligent decision-making across industries. All products are available for secure on-premise deployment.",
       },
       products: [
         {
-          tagline: "Enterprise Knowledge GenAI Platform",
+          tagline: "Enterprise Knowledge AI Platform",
           description:
             "icarKno™ is a context-aware conversational AI platform designed for enterprise knowledge management. It ingests multimodal data, including PDFs, web pages, YouTube videos, and scanned documents, and enables LLM-based Retrieval-Augmented Generation (RAG) with verifiable citations.",
           features: [
             "Multimodal data ingestion (PDFs, web, YouTube, scanned docs)",
-            "LLM-based RAG with verifiable citations",
-            "Multi-domain expertise integration",
+            "Retrieval-augmented generation with source citations",
+            "Domain-specific knowledge integration",
             "Agentic workflows for governance and enterprise",
             "On-premise deployment with complete data sovereignty",
-            "VLM integration for visual reasoning and OCR-based tasks",
+            "OCR and vision-language model integration for document processing",
           ],
         },
         {
@@ -696,12 +696,12 @@ const translations = {
           {
             name: "Meeting Summarizer",
             description:
-              "On-premise AI-powered meeting summarization tool that captures and summarizes key meeting insights with AI-powered transcription and context tagging.",
+              "On-premises meeting assistant that transcribes discussions and generates structured summaries. Includes topic identification and contextual classification.",
           },
           {
             name: "On-Premise Knowledge Agent",
             description:
-              "A secure on-premise AI agent designed to organize enterprise knowledge and answer complex data queries instantly.",
+              "A secure on-premises AI agent designed to organise enterprise knowledge and enable natural language querying of enterprise knowledge repositories.",
           },
           {
             name: "Multilingual Chatbot",
@@ -711,12 +711,12 @@ const translations = {
           {
             name: "Generative AI Conversational Agent",
             description:
-              "A next-gen conversational AI that crafts human-like responses, enabling smart automation for business interactions.",
+              "Generative AI for conversational interaction and workflow automation, delivering contextually relevant natural language responses and AI-assisted workflow automation for business interactions.",
           },
           {
             name: "IDMS",
             description:
-              "Intelligent Data Management System for business intelligence and data analysis, transforming enterprise data into actionable insights.",
+              "Intelligent Data Management System that integrates and analyses enterprise data for reporting and decision-making.",
           },
         ],
         exploreLink: "Explore",
@@ -732,21 +732,21 @@ const translations = {
       hero: {
         badge: "About",
         heading: "About Carnot Research",
-        para1: "Carnot Research is an applied artificial intelligence company building secure, domain-aligned AI infrastructure for government, defense, and enterprise environments.",
-        para2: "We operate where intelligence must be controlled, contextual, and dependable, transforming advanced AI research into operational systems designed for high-stakes decision environments.",
+        para1: "Carnot Research is an applied artificial intelligence company building secure, domain-specific AI systems and infrastructure for government, defense, and enterprise environments.",
+        para2: "We operate where intelligence must be controlled, contextual, and dependable, transforming advanced AI research into operational systems designed for high-stakes operational and decision-making environments.",
       },
       whoWeAre: {
         eyebrow: "Who We Are",
         heading: "A research-driven AI company focused on institutional intelligence",
-        para1: "Carnot Research is a research-driven AI company founded at IIT Delhi by Prof. Brejesh Lall and Dr. Amit Oberoi, focused on institutional intelligence systems. Our team includes artificial intelligence researchers, system architects, and deployment engineers committed to building long-term AI infrastructure rather than short-term experimental tools.",
+        para1: "Carnot Research is a research-driven AI company founded at IIT Delhi by Prof. Brejesh Lall and Dr. Amit Oberoi, focused on AI-powered knowledge management and decision-support systems. Our team includes artificial intelligence researchers, system architects, and deployment engineers committed to building long-term AI infrastructure rather than short-term experimental tools.",
         para2: "We partner with organizations that require:",
         bullets: [
           "Secure and governed AI systems",
           "Controlled data environments",
-          "High-reliability deployment models",
+          "Reliable and resilient deployment architectures",
           "Scalable enterprise integration",
         ],
-        outro: "We are building AI not as a feature layer, but as foundational infrastructure.",
+        outro: "We are building AI as an integral component of enterprise infrastructure, not as a temporary feature layer.",
       },
       whatWeDo: {
         eyebrow: "What We Do",
@@ -757,15 +757,15 @@ const translations = {
           { title: "Secure Enterprise Intelligence", body: "Context-aware AI solutions that operate within governed and compliant infrastructure." },
           { title: "Domain-Aligned Deployments", body: "Customized AI architectures engineered for specific operational workflows and institutional requirements." },
         ],
-        outro: "Each system is architected for resilience, scalability, and measurable institutional impact.",
+        outro: "Our systems are designed for reliability, scalability and integration, delivering operational efficiency and improved information access.",
       },
       whyWeExist: {
         eyebrow: "Why We Exist",
         heading: "Modern artificial intelligence is advancing rapidly.",
-        para1: "Most platforms, however, are built for general-purpose cloud environments. Institutions operating in sensitive and mission-critical domains require a higher standard of AI infrastructure: one defined by control, reliability, contextual depth, and long-term stability.",
+        para1: "Most platforms, however, are built for general-purpose cloud environments. Institutions operating in sensitive and mission-critical domains require a higher standard of AI infrastructure: one defined by control, reliability, domain-specific contextual understanding, and long-term stability.",
         highlight: "Carnot Research exists to meet that need.",
         para2: "We believe artificial intelligence must function as trusted institutional infrastructure, secure by design, aligned with operational realities, and built to support human decision-making at scale.",
-        quote: "Our commitment is to deliver enterprise AI systems that strengthen institutional capability across India and beyond.",
+        quote: "Our commitment is to deliver enterprise AI systems that strengthen institutional decision-making and operational capabilities across India and beyond.",
       },
       slides: [
         { label: "Research Lab", description: "Where AI research meets engineering rigor. Our teams model, test, and validate systems before any deployment." },
@@ -940,7 +940,7 @@ const translations = {
       },
       nlp: {
         heading: "Natural Language Processing",
-        desc: "Our NLP work focuses on building deployable, domain-specific language models that extract intelligence from unstructured, multilingual, and multimodal data, including documents, web pages, audio, video, and scanned PDFs.",
+        desc: "Our NLP work focuses on building deployable, domain-specific language models that extract, structure and analyse information from unstructured, multilingual, and multimodal data, including documents, web pages, audio, video, and scanned PDFs.",
       },
       cv: {
         heading: "Computer Vision",
@@ -958,7 +958,7 @@ const translations = {
       },
       cta: {
         heading: "Collaborate with us on research",
-        desc: "Partner with Carnot Research for managed, deployable research that converts into scalable tools and IP.",
+        desc: "Partner with Carnot Research to translate applied AI research into deployable technologies and proprietary intellectual property.",
         btn: "Get in Touch",
       },
     },
@@ -1161,15 +1161,15 @@ const translations = {
       hero: {
         heading: "Secure. Offline. Mission-Ready AI.",
         p1: "A fully on-premise, multimodal AI knowledge system engineered for high-stakes environments where security, reliability, and contextual intelligence are non-negotiable.",
-        p2: "Transform any operational setup into an intelligent, self-contained knowledge engine, without cloud dependency.",
+        p2: "A secure, locally deployed AI knowledge platform.",
         btn: "Try Product",
       },
       whatIs: {
         heading: "What is icarKno™?",
-        p1: "icarKno™ is a secure, offline AI knowledge and reasoning system designed for mission-critical environments. It is built for use in government, defense, enterprise, and field operations. It allows for real-time understanding of complex documents, supports multilingual voice interaction, and extracts structured intelligence all on-premise.",
-        p2: "Unlike generic cloud-based AI tools, icarKno™ works within controlled environments. It combines domain-specific reasoning, multimodal processing, and contextual awareness into a single system that can be deployed.",
-        p3: "It is not just a chatbot; it is an operational intelligence platform.",
-        features: ["On-Premise Deployment", "Multimodal Reasoning", "Multilingual Voice Interface", "Structured Intelligence Extraction"],
+        p1: "icarKno™ is a secure, multimodal AI knowledge platform designed for data-sensitive environments. Powered by retrieval-augmented generation (RAG), it enables natural language interaction with institutional knowledge and generates responses supported by source citations. It supports multilingual interaction, multimodal document processing and domain-specific workflows, with on-premises, offline and air-gapped deployment options, subject to verified capabilities.",
+        p2: "On-demand analysis and retrieval of information from complex documents.",
+        p3: "Extracts structured information from unstructured data sources.",
+        features: ["On-Premise Deployment", "Multimodal Reasoning", "Multilingual Voice Interface", "Structured Information Extraction"],
       },
       problem: {
         heading: "The Problem icarKno™ Solves",
@@ -1177,9 +1177,9 @@ const translations = {
         items: [
           "Dependence on the internet disrupts operations in field and rural areas.",
           "Sensitive data can leave secure locations.",
-          "Generic AI lacks specific reasoning for various fields.",
+          "General-purpose platforms may lack domain-specific knowledge and contextual reasoning capabilities.",
           "Important documents are unstructured and not fully used.",
-          "There is no ability for secure, isolated deployment.",
+          "Many cloud-dependent AI platforms are unsuitable for isolated deployments.",
           "There is limited understanding of context or situation.",
         ],
         closing: "Organizations in defense, government, disaster response, aviation, and critical infrastructure need AI systems that work reliably under these constraints.",
@@ -1190,10 +1190,10 @@ const translations = {
         items: [
           { title: "100% Offline Operation", description: "Fully air-gapped AI inference with no external connectivity required." },
           { title: "Multilingual Intelligence", description: "Supports over 22 Indian languages with voice-first interaction capability." },
-          { title: "Deep Document Intelligence", description: "Understands both structured and unstructured documents, including SOPs, scanned PDFs, policy documents, forms, and manuals." },
-          { title: "Multimodal Processing", description: "Integrates voice, text, documents, and visual inputs into a unified reasoning framework." },
-          { title: "Agentic Workflow Execution", description: "Goes beyond Q&A to provide structured responses, action recommendations, and workflow assistance." },
-          { title: "Secure Architecture", description: "Government and defense-grade architecture designed for sensitive deployments." },
+          { title: "Multimodal Document Intelligence", description: "Understands both structured and unstructured documents, including SOPs, scanned PDFs, policy documents, forms, and manuals." },
+          { title: "Multimodal Processing", description: "Uses an integrated pipeline for multimodal processing, retrieval and response generation." },
+          { title: "AI-assisted Workflows", description: "Goes beyond Q&A to provide structured responses, action recommendations, and workflow assistance." },
+          { title: "Secure Architecture", description: "Designed for environments with stringent security requirements." },
         ],
       },
       useCases: {
@@ -1201,9 +1201,9 @@ const translations = {
         items: [
           { title: "Disaster Management", description: "Provides offline multilingual access to emergency protocols, district plans, hazard manuals, and field documentation. It helps responders with structured guidance even when networks fail." },
           { title: "Defense & Field Intelligence", description: "Enables secure analysis of classified documents, operational logs, and intelligence reports in air-gapped environments. Supports rapid retrieval and contextual reasoning in mission scenarios." },
-          { title: "Aviation & Flight Operations", description: "Offers real-time reasoning over technical manuals, checklists, and operational documentation to lessen cognitive load during critical situations." },
+          { title: "Aviation & Flight Operations", description: "Contextual retrieval of authorised aviation manuals and checklists." },
           { title: "Legal & Policy Analysis", description: "Processes acts, judgments, contracts, and government orders to provide structured comparisons, detect contradictions, and offer cited insights." },
-          { title: "Government Field Operations", description: "Helps officers access policies, forms, and regulatory documents in local languages instantly, improving administrative efficiency and public service delivery." },
+          { title: "Government Field Operations", description: "Rapid access to policies, forms and regulatory information in local languages." },
           { title: "Enterprise Knowledge Systems", description: "Converts internal documents, SOPs, and operational data into structured, searchable intelligence while keeping data secure." },
         ],
       },
@@ -1212,12 +1212,10 @@ const translations = {
         col1: "Traditional Cloud AI",
         col2: "icarKno™",
         rows: [
-          { cloud: "Requires internet connectivity", icarkno: "Fully offline, air-gapped capable" },
-          { cloud: "Data processed externally", icarkno: "Complete on-premise control" },
+          { cloud: "Requires internet connectivity", icarkno: "Supports air-gapped deployment" },
+          { cloud: "Externally hosted infrastructure", icarkno: "Organisation-controlled infrastructure" },
           { cloud: "Generic responses", icarkno: "Domain-tuned intelligence" },
-          { cloud: "Surface-level Q&A", icarkno: "Structured, cited reasoning" },
-          { cloud: "Limited document parsing", icarkno: "Deep multimodal document understanding" },
-          { cloud: "Consumer-grade security", icarkno: "Government & defense-grade architecture" },
+          { cloud: "Source citation support varies by platform", icarkno: "Source-grounded responses with verifiable citations" },
         ],
       },
       faq: {
@@ -1242,19 +1240,19 @@ const translations = {
     saathiPage: {
       hero: {
         awardBadge: "Award Winner · JICA–BCG–FITT IIT Delhi",
-        heading: "Your Delhi Public",
-        headingAccent: "Transport Assistant",
-        desc: "SAATHI is an award-winning multilingual AI assistant that helps Delhi commuters plan journeys, check metro and bus schedules, find fares, and get emergency help by voice or text in English, Hindi, or any regional or foreign language.",
-        languagePill: "Ask in English, Hindi, or any language, by typing or voice",
+        heading: "Multilingual AI assistant for",
+        headingAccent: "Delhi’s public transport network",
+        desc: "SAATHI helps Delhi commuters plan journeys, check metro and bus schedules, check fares, and access emergency helpline information through text or voice in supported languages.",
+        languagePill: "Available in supported languages through text or voice",
         btnTry: "Try SAATHI Live",
         btnContact: "Contact Us",
         chat: {
           title: "SAATHI",
-          subtitle: "Delhi Public Transport Assistant",
+          subtitle: "Multilingual AI assistant for Delhi’s public transport network",
           online: "Online",
-          msg1User: "How to reach Connaught Place by multi-modal journey?",
+          msg1User: "How can I reach Connaught Place using public transport?",
           msg1Bot: "Take Bus 615 from your nearest stop to AIIMS Metro Station, then board the Yellow Line towards Samaypur Badli and alight at Rajiv Chowk. Journey time: ~35 mins.",
-          msg2User: "What is the helpline for medical emergency?",
+          msg2User: "What is the helpline number for a medical emergency?",
           msg2BotPre: "For medical emergencies at metro stations, call ",
           msg2BotMid: " (DMRC Helpline) or ",
           msg2BotPost: " (National Emergency).",
@@ -1264,14 +1262,14 @@ const translations = {
       capabilities: {
         eyebrow: "Capabilities",
         heading: "What you can ask SAATHI",
-        desc: "Ask your questions in English, Hindi, or any regional or foreign language, either by typing or using voice recording.",
+        desc: "Ask questions in supported languages through text or voice.",
         items: [
-          { title: "Plan a Journey", desc: "Find the best routes using metro, bus, or multi-modal journeys. Get step-by-step directions from any origin to destination in Delhi." },
+          { title: "Plan a Journey", desc: "Find the best routes using metro, bus, or multimodal journeys. Get step-by-step directions from any origin to destination in Delhi." },
           { title: "Metro Stations Info", desc: "Check details of accessibility offerings and facilities available at metro stations: lifts, ramps, wheelchair access, and more." },
-          { title: "Timings & Frequency", desc: "Get schedules for metro & buses, including first and last metro timings, peak-hour frequencies, and service updates." },
+          { title: "Timings & Frequency", desc: "Check scheduled metro and bus service information, including first and last metro timings and scheduled peak-hour frequencies." },
           { title: "Fares & Cards", desc: "Learn about journey fares, metro and bus options, smart card recharge, and the best ticketing options for your commute." },
-          { title: "Emergency Help", desc: "Access emergency helpline numbers for medical emergencies, lost belongings, security concerns, and station-level support." },
-          { title: "Voice Messages", desc: "Record voice messages and get audio responses. Just speak your question and SAATHI listens and replies in your preferred language." },
+          { title: "Emergency Helpline Information", desc: "Access emergency helpline numbers for medical emergencies, lost belongings, security concerns, and station-level support." },
+          { title: "Voice-based Interaction", desc: "Ask questions by voice and receive audio responses in supported languages." },
         ],
       },
       quickQuestions: {
@@ -1279,11 +1277,11 @@ const translations = {
         heading: "Quick Questions",
         desc: "Tap any question below to try it on SAATHI, or ask your own.",
         items: [
-          "How to reach Connaught Place by multi-modal journey?",
+          "How can I reach Connaught Place using public transport?",
           "Can you provide information on the wheelchair availability on Munrika station?",
           "How do I get my lost wallet which I lost at the station?",
           "What is the fare of bus from Hauz Khas to Connaught Place?",
-          "What is the helpline for medical emergency?",
+          "What is the helpline number for a medical emergency?",
         ],
         btn: "Open SAATHI and ask your question",
       },
@@ -1295,7 +1293,7 @@ const translations = {
       },
       cta: {
         heading: "Ready to try SAATHI?",
-        desc: "Start planning your Delhi commute right now. No sign-up needed. Ask in any language by text or voice.",
+        desc: "Start planning your Delhi commute right now. No sign-up needed. Ask in a supported language through text or voice.",
         btnTry: "Try SAATHI Live",
         btnProducts: "View all products",
       },
@@ -1303,40 +1301,40 @@ const translations = {
     bharGatiPage: {
       hero: {
         heading: "AI-Driven Movement and Performance Intelligence",
-        p1: "An AI platform designed to change how we analyze human movement, assess biomechanics, and provide performance feedback using computer vision and smart modeling.",
-        p2: "Created for sports science, rehabilitation, motion research, and precise analytics, BharGati™ delivers lab-quality insights into real-world settings.",
+        p1: "Computer vision-based human movement analysis and performance assessment using biomechanical modelling and deep learning.",
+        p2: "BharGati™ provides quantitative movement analysis and camera-based biomechanical insights for sports science, rehabilitation and motion research.",
         btnDemo: "Demo",
         btnBrochure: "Brochure",
       },
       whatIs: {
         heading: "What is BharGati™?",
-        p1: "BharGati™ AI is an AI-powered system for movement analysis and performance intelligence. It captures, interprets, and quantifies human motion using computer vision, deep learning, and biomechanical modeling.",
-        p2: "It improves athletic assessment, rehabilitation tracking, and real-time movement interpretation by providing accurate metrics and useful insights directly from visual data inputs. There is no need for wearable sensors or external tracking systems.",
+        p1: "BharGati™ AI is an AI-powered system for movement analysis and performance intelligence. It captures, interprets, and quantifies human motion using computer vision, deep learning, and biomechanical modelling.",
+        p2: "It improves athletic assessment, rehabilitation tracking, and real-time movement interpretation by providing accurate metrics and useful insights directly from video inputs. There is no need for wearable sensors or external tracking systems.",
         p3: "Whether you're a sports scientist, coach, physical therapist, or research professional, BharGati™ is designed to turn movement into intelligence.",
-        highlights: ["Vision-based capture", "Biomechanics analytics", "Real-time feedback", "No wearables needed"],
+        highlights: ["Vision-based capture", "Biomechanical analysis", "Real-time feedback", "No wearables needed"],
       },
       problem: {
         heading: "The Problem BharGati™ Solves",
         desc: "Traditional motion analysis systems are often:",
         items: [
-          "Expensive and requires a lot of hardware.",
+          "Expensive and dependent on specialised hardware.",
           "Restricted to lab environments.",
           "Dependent on specialized sensors or markers.",
           "Difficult to use in real-world training and field conditions.",
         ],
         closing: "This limits access to high-quality biomechanical insights for many practitioners, athletes, and clinics.",
-        closing2: "BharGati™ brings precise assessment out of the lab and into practice.",
+        closing2: "Camera-based motion analysis for training, research and rehabilitation.",
         closing3: "BharGati™ addresses this by offering camera-based AI motion analysis that is affordable, scalable, and usable in real training or clinical settings.",
       },
       capabilities: {
         heading: "Core Capabilities",
         items: [
-          { title: "Vision-Driven Movement Capture", description: "Extracts motion data from standard video feeds with high precision." },
+          { title: "Vision-Driven Movement Capture", description: "Extracts motion data from supported video feeds for quantitative movement analysis." },
           { title: "Biomechanical Metrics & Analytics", description: "Provides detailed performance metrics, including joint angles, posture assessments, gait parameters, and symmetry indices." },
-          { title: "Sports Performance Insight", description: "Helps evaluate athletic performance, refine techniques, and develop injury prevention strategies." },
+          { title: "Sports Performance Insights", description: "Supports movement assessment and injury risk identification." },
           { title: "Actionable Visual Reports", description: "Offers dashboards with annotated movement insights, trend graphs, and easy-to-understand summaries." },
-          { title: "Scalable Deployment", description: "Works with standard camera systems, making it suitable for field training, clinics, and labs." },
-          { title: "Progress Tracking", description: "Session-to-session comparison and analytics to quantify improvement and reduce guesswork." },
+          { title: "Scalable Deployment", description: "Compatible with supported standard camera systems." },
+          { title: "Progress Tracking", description: "Objective assessment of performance changes across sessions." },
         ],
       },
       comparison: {
@@ -1345,8 +1343,8 @@ const translations = {
         col2: "BharGati™ AI",
         rows: [
           { traditional: "Requires specialized sensors", bhargati: "Vision-based, no wearables" },
-          { traditional: "Lab-only environments", bhargati: "Field & real-world capable" },
-          { traditional: "High setup costs", bhargati: "Camera-agnostic and scalable" },
+          { traditional: "Lab-only environments", bhargati: "Designed for field-based deployment" },
+          { traditional: "High setup costs", bhargati: "Compatible with supported standard camera systems" },
           { traditional: "Limited real-time feedback", bhargati: "Real-time AI-driven insights" },
           { traditional: "Manual interpretation", bhargati: "Automated metrics & visual outputs" },
         ],
@@ -1355,20 +1353,20 @@ const translations = {
         heading: "FAQ",
         items: [
           { q: "How can BharGati™ help me improve my performance?", a: "BharGati™ analyzes your movements in real time and gives instant feedback on your technique, helping you train smarter, correct mistakes faster, and improve performance more efficiently." },
-          { q: "What makes BharGati™ different from normal training apps?", a: "Unlike regular fitness apps, BharGati™ uses advanced computer vision to understand your body movement from video and provide accurate, AI-powered insights instead of generic workout suggestions." },
+          { q: "What makes BharGati™ different from conventional fitness and training applications?", a: "Unlike regular fitness apps, BharGati™ uses advanced computer vision to understand your body movement from video and provide accurate, AI-powered insights instead of generic workout suggestions." },
           { q: "Do I need professional equipment to use BharGati™?", a: "No. BharGati™ works with standard video input and does not require wearable sensors or expensive hardware, making it easy to use anywhere." },
-          { q: "Can BharGati™ really track my body movement accurately?", a: "Yes. BharGati™ uses advanced pose estimation technology to track joints and body positions with high precision, allowing detailed analysis of posture, motion, and technique." },
+          { q: "How does BharGati™ track body movement?", a: "BharGati™ uses pose estimation to track joints and body positions from video for analysis of posture, motion and technique." },
           { q: "Is BharGati™ only for professional athletes?", a: "Not at all. BharGati™ is designed for everyone from beginners and fitness enthusiasts to coaches and professional athletes who want deeper performance insights." },
-          { q: "How does BharGati™ help prevent injuries?", a: "By identifying incorrect posture, imbalance, or inefficient movement, BharGati™ helps you correct your form early, reducing the risk of strain and injury during training." },
+          { q: "How does BharGati™ support movement assessment?", a: "BharGati™ supports movement assessment and injury risk identification by highlighting posture, balance and movement patterns." },
           { q: "Can I track my progress over time?", a: "Yes. BharGati™ stores your performance data and provides detailed analytics so you can see improvements, compare sessions, and stay motivated." },
           { q: "How do I get started with BharGati™?", a: "You can sign up on the platform, upload your training video, and start receiving AI-powered motion analysis and performance feedback right away." },
         ],
         btn: "Talk to our team",
       },
       dashboard: {
-        consoleSubtitle: "Movement Intelligence Dashboard",
+        consoleSubtitle: "Illustrative Movement Intelligence Dashboard",
         session: "Session: Sprint Drill",
-        live: "Live",
+        live: "Example data",
         cameraFeed: "Camera Feed",
         cameraSubtitle: "Pose + joint tracking",
         keyMetrics: "Key Metrics",
@@ -1506,17 +1504,17 @@ const translations = {
         btnBrochure: "Download Brochure",
       },
       stats: [
-        { value: "93.2%", label: "Accuracy" },
-        { value: "15+", label: "Languages" },
-        { value: "30%", label: "Cost Savings" },
+        { value: "93.2%", label: "Response accuracy (intent classification)" },
+        { value: "22+", label: "Languages" },
+        { value: "30%", label: "Cost savings (pilot deployments)" },
       ],
       features: [
-        "24/7 Automated Support: dramatically cuts call centre volume",
-        "Multilingual NLP Engine: 15+ languages including Hindi, Telugu, Arabic, French",
-        "Advanced Knowledge Base: 1,247+ policy documents, 5,832+ Q&A pairs",
+        "24/7 Automated Support: reduces routine call centre volume",
+        "Multilingual NLP Engine: 22+ languages including Hindi, Telugu, Arabic, French",
+        "Advanced Knowledge Base: 1,247+ policy documents, 5,832+ Q&A pairs (illustrative dataset)",
         "Analytics Dashboard: intent trends, satisfaction scores, language usage",
-        "Voice Integration: Speech-to-Text and Text-to-Speech (Google Cloud Speech API, Neural TTS)",
-        "Security: SOC 2 Type II, GDPR compliance, HTTPS/TLS, RBAC",
+        "Voice Integration: Speech-to-Text and Text-to-Speech (Google Cloud Speech API, cloud-connected, optional)",
+        "Security: HTTPS/TLS, RBAC (SOC 2 and GDPR applicability subject to verification)",
         "Integrates with Salesforce, SAP, Oracle, Microsoft Dynamics, government portals",
       ],
       architecture: {
@@ -1531,10 +1529,10 @@ const translations = {
       sectorImpact: {
         heading: "Sector Impact",
         items: [
-          { title: "Banking & Financial Services (BFSI)", desc: "Automates balance inquiries, transaction history, fund transfers, and fraud alerts. Financial institutions report 80% automation of Tier-1 questions and 30% cost savings." },
+          { title: "Banking & Financial Services (BFSI)", desc: "Automates balance inquiries, transaction history, fund transfers, and fraud alerts. In pilot deployments, up to 80% automation of Tier-1 questions and 30% cost savings have been reported." },
           { title: "Ministry of Corporate Affairs & Government Services", desc: "Unified communication channel for corporate stakeholders, answering compliance queries and filing procedures in the user's preferred language and improving regulatory compliance." },
         ],
-        provenResults: "Proven Results: 1,317+ conversations/day · 93.2% response accuracy · 30% reduction in support costs · 80% of routine queries automated",
+        provenResults: "Reported Results: 1,317+ conversations/day · 93.2% response accuracy (intent classification) · 30% reduction in support costs (pilot deployments) · 80% of routine queries automated",
       },
       cta: {
         heading: "Ready to deploy?",

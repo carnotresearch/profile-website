@@ -4,11 +4,11 @@ import { BharGatiContent } from "./content"
 export const metadata: Metadata = {
   title: "BharGati™ | Movement & Performance Intelligence | Carnot Research",
   description:
-    "AI-driven movement and performance intelligence using computer vision and biomechanical analytics. Lab-quality insights in real-world sports science and rehabilitation settings.",
+    "Computer vision-based human movement analysis and camera-based biomechanical insights for sports science and rehabilitation.",
   openGraph: {
     title: "BharGati™ - AI-Driven Movement and Performance Intelligence",
     description:
-      "Analyze human movement, assess biomechanics, and provide performance feedback using computer vision and smart modeling.",
+      "Computer vision-based human movement analysis and performance assessment using biomechanical modelling and deep learning.",
     url: "https://carnotresearch.com/products/bhargati",
   },
   alternates: { canonical: "https://carnotresearch.com/products/bhargati" },
@@ -32,7 +32,7 @@ const softwareSchema = {
     "Vision-based pose and gait analysis from standard cameras",
     "Biomechanical metrics: joint angles, posture, symmetry",
     "Real-time AI-driven performance feedback",
-    "Sports performance analysis and injury prevention",
+    "Supports movement assessment and injury risk identification",
     "Session-to-session progress tracking",
     "No wearables or specialised sensors needed",
   ],
@@ -65,7 +65,7 @@ const faqs = [
     a: "BharGati™ analyzes your movements in real time and gives instant feedback on your technique, helping you train smarter, correct mistakes faster, and improve performance more efficiently.",
   },
   {
-    q: "What makes BharGati™ different from normal training apps?",
+    q: "What makes BharGati™ different from conventional fitness and training applications?",
     a: "Unlike regular fitness apps, BharGati™ uses advanced computer vision to understand your body movement from video and provide accurate, AI-powered insights instead of generic workout suggestions.",
   },
   {
@@ -73,16 +73,16 @@ const faqs = [
     a: "No. BharGati™ works with standard video input and does not require wearable sensors or expensive hardware, making it easy to use anywhere.",
   },
   {
-    q: "Can BharGati™ really track my body movement accurately?",
-    a: "Yes. BharGati™ uses advanced pose estimation technology to track joints and body positions with high precision, allowing detailed analysis of posture, motion, and technique.",
+    q: "How does BharGati™ track body movement?",
+    a: "BharGati™ uses pose estimation to track joints and body positions from video for analysis of posture, motion and technique.",
   },
   {
     q: "Is BharGati™ only for professional athletes?",
     a: "Not at all. BharGati™ is designed for everyone from beginners and fitness enthusiasts to coaches and professional athletes who want deeper performance insights.",
   },
   {
-    q: "How does BharGati™ help prevent injuries?",
-    a: "By identifying incorrect posture, imbalance, or inefficient movement, BharGati™ helps you correct your form early, reducing the risk of strain and injury during training.",
+    q: "How does BharGati™ support movement assessment?",
+    a: "BharGati™ supports movement assessment and injury risk identification by highlighting posture, balance and movement patterns.",
   },
   {
     q: "Can I track my progress over time?",

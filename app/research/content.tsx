@@ -33,22 +33,22 @@ const nlpCapabilities = [
   { icon: FileText, name: "Summarization & Briefing", description: "Generate concise, actionable summaries from long reports or policies.", iconBg: "bg-[#fef3ff]", iconColor: "text-[#c11574]" },
   { icon: Mic, name: "Speech-to-Text", description: "Convert audio content into searchable transcripts.", iconBg: "bg-[#fff3c6]", iconColor: "text-[#b54708]" },
   { icon: ScanText, name: "OCR & Visual Reasoning", description: "Digitize and understand scanned or handwritten documents using OCR + VLMs.", iconBg: "bg-[#ecfdf3]", iconColor: "text-[#15803d]" },
-  { icon: Tag, name: "Named Entity Recognition", description: "Extract structured information like names, locations, and policies.", iconBg: "bg-[#eff6ff]", iconColor: "text-[#1d4ed8]" },
-  { icon: Layers, name: "Document Classification", description: "Automatically tag and route documents based on content and intent.", iconBg: "bg-[#f1f5f9]", iconColor: "text-[#0f172a]" },
+  { icon: Tag, name: "Named Entity Recognition", description: "Identifies people, organisations, locations and domain-specific references.", iconBg: "bg-[#eff6ff]", iconColor: "text-[#1d4ed8]" },
+  { icon: Layers, name: "Document Classification", description: "Classifies documents by content and predefined categories.", iconBg: "bg-[#f1f5f9]", iconColor: "text-[#0f172a]" },
   { icon: Brain, name: "Intent Detection", description: "Understand user goals in conversations for accurate routing.", iconBg: "bg-[#e0fdf4]", iconColor: "text-[#027a48]" },
   { icon: FileSearch, name: "Multimodal Data Fusion", description: "Integrate text, image, speech, and video for richer insights.", iconBg: "bg-[#fef9c3]", iconColor: "text-[#854d0e]" },
-  { icon: BarChart3, name: "Sentiment Analysis", description: "Extract opinions and trends from social, internal, and public feedback.", iconBg: "bg-[#e5deff]", iconColor: "text-[#6d28d9]" },
+  { icon: BarChart3, name: "Sentiment Analysis", description: "Identifies sentiment, opinions and attitudes in text.", iconBg: "bg-[#e5deff]", iconColor: "text-[#6d28d9]" },
 ]
 
 const cvCapabilities = [
-  { icon: Eye,          name: "Object Detection",       description: "Pedestrian detection, medical imaging, image search, and object counting.",                    iconBg: "bg-[#fee4e2]", iconColor: "text-[#b42318]" },
+  { icon: Eye,          name: "Object Detection",       description: "Pedestrian detection, medical imaging and object counting.",                    iconBg: "bg-[#fee4e2]", iconColor: "text-[#b42318]" },
   { icon: ScanFace,     name: "Face Recognition",       description: "Retail crime prevention, facial biometrics, automated attendance.",                            iconBg: "bg-[#eff6ff]", iconColor: "text-[#1d4ed8]" },
-  { icon: MonitorPlay,  name: "Video Analytics",        description: "Patient monitoring, predictive maintenance, surveillance, autonomous vehicles.",                iconBg: "bg-[#e0f2fe]", iconColor: "text-[#0369a1]" },
+  { icon: MonitorPlay,  name: "Video Analytics",        description: "Patient monitoring, visual inspection and anomaly detection, surveillance, autonomous vehicles.",                iconBg: "bg-[#e0f2fe]", iconColor: "text-[#0369a1]" },
   { icon: Activity,     name: "Activity Recognition",   description: "Security, fitness tracking, fall detection, elderly care, event detection.",                   iconBg: "bg-[#fef3ff]", iconColor: "text-[#c11574]" },
-  { icon: Smile,        name: "Emotion Recognition",    description: "Market research, e-learning, counselling, driver fatigue monitoring.",                         iconBg: "bg-[#fff3c6]", iconColor: "text-[#b54708]" },
+  { icon: Smile,        name: "Facial Expression Analysis", description: "Facial expression analysis and observable behavioural indicators for market research, e-learning and counselling.",                         iconBg: "bg-[#fff3c6]", iconColor: "text-[#b54708]" },
   { icon: Accessibility,name: "Pose Estimation",        description: "Gait analysis, animation, gaming, virtual/augmented reality.",                                 iconBg: "bg-[#ecfdf3]", iconColor: "text-[#15803d]" },
-  { icon: Mountain,     name: "Depth Estimation",       description: "Robotics, trajectory estimation, augmented reality, haze removal.",                            iconBg: "bg-[#e5deff]", iconColor: "text-[#6d28d9]" },
-  { icon: Grid3X3,      name: "Semantic Segmentation",  description: "Bio-medical diagnosis, autonomous driving, satellite image processing.",                        iconBg: "bg-[#e0fdf4]", iconColor: "text-[#027a48]" },
+  { icon: Mountain,     name: "Depth Estimation",       description: "Robotics, trajectory estimation and augmented reality.",                            iconBg: "bg-[#e5deff]", iconColor: "text-[#6d28d9]" },
+  { icon: Grid3X3,      name: "Semantic Segmentation",  description: "Biomedical image segmentation, autonomous driving, satellite image processing.",                        iconBg: "bg-[#e0fdf4]", iconColor: "text-[#027a48]" },
   { icon: Crosshair,    name: "Object Tracking",        description: "Sports analytics, human-computer interaction, autonomous driving.",                            iconBg: "bg-[#f1f5f9]", iconColor: "text-[#0f172a]" },
 ]
 

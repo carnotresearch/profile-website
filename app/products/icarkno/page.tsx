@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "icarKno™ - Secure. Offline. Mission-Ready AI",
-    description: "Transform any operational setup into an intelligent, self-contained knowledge engine.",
+    description: "A secure, locally deployed AI knowledge platform.",
     url: "https://carnotresearch.com/products/icarkno",
   },
   alternates: { canonical: "https://carnotresearch.com/products/icarkno" },
@@ -31,7 +31,7 @@ const softwareSchema = {
   applicationSubCategory: "EnterpriseAI",
   operatingSystem: "Linux, Windows, On-Premise",
   description:
-    "A fully on-premise, multimodal AI knowledge system for government, defense, and enterprise. Supports RAG with verifiable citations, agentic workflows, and VLM integration. Air-gap capable with zero cloud dependency.",
+    "A fully on-premise, multimodal AI knowledge system for government, defense, and enterprise. Supports RAG with verifiable citations, AI-assisted workflows, and VLM integration. Supports air-gapped deployment.",
   url: "https://carnotresearch.com/products/icarkno",
   screenshot: "https://carnotresearch.com/assets/products/homepage/homepage_icarKno.png",
   mainEntityOfPage: {
@@ -42,8 +42,8 @@ const softwareSchema = {
     "100% on-premise deployment",
     "Multimodal data ingestion (PDF, video, audio, scanned docs)",
     "RAG with verifiable source citations",
-    "Agentic AI workflows",
-    "Air-gap capable, zero cloud dependency",
+    "AI-assisted workflows",
+    "Supports air-gapped deployment",
     "VLM integration for visual reasoning",
   ],
   provider: {

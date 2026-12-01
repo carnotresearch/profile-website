@@ -29,8 +29,8 @@ const clients = [
 const certifications = [
   { icon: Award,       title: "CMMI Level 3",      detail: "Cert No. ECI/2411/0710", iconBg: "bg-amber-50", iconColor: "text-amber-600", border: "border-amber-100 hover:border-amber-300" },
   { icon: ShieldCheck, title: "ISO/IEC 27001:2022", detail: "Cert No. IN241123021",  iconBg: "bg-blue-50",  iconColor: "text-blue-600",  border: "border-blue-100 hover:border-blue-300"  },
-  { icon: BadgeCheck,  title: "DPIIT Certified",    detail: "Cert No. DIPP162658",   iconBg: "bg-blue-50",  iconColor: "text-blue-600",  border: "border-blue-100 hover:border-blue-300"  },
-  { icon: Building,    title: "MSME Certified",     detail: "UDYAM-DL-08-0069895",   iconBg: "bg-cyan-50",  iconColor: "text-cyan-600",  border: "border-cyan-100 hover:border-cyan-300"  },
+  { icon: BadgeCheck,  title: "DPIIT-recognised startup",    detail: "Cert No. DIPP162658",   iconBg: "bg-blue-50",  iconColor: "text-blue-600",  border: "border-blue-100 hover:border-blue-300"  },
+  { icon: Building,    title: "Udyam-registered MSME",     detail: "UDYAM-DL-08-0069895",   iconBg: "bg-cyan-50",  iconColor: "text-cyan-600",  border: "border-cyan-100 hover:border-cyan-300"  },
 ]
 
 // ── Helpers ────────────────────────────────────────────────────────────────────

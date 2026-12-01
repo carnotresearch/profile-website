@@ -52,7 +52,7 @@ function FadeUp({
 const slideIconData: { icon: LucideIcon; gradientClass: string }[] = [
   {
     icon: Cpu,
-    gradientClass: "from-[#0b2149] via-[#1a3a6e] to-[#1a57eb]",
+    gradientClass: "from-[#0b2149] via-[#1e293b] to-[#334155]",
   },
   {
     icon: Server,
@@ -68,10 +68,10 @@ const slideIconData: { icon: LucideIcon; gradientClass: string }[] = [
 const capabilityStyleData = [
   {
     icon: Server,
-    iconBg: "bg-blue-50",
-    iconColor: "text-blue-600",
-    stripe: "from-[#1a57eb] to-[#1a57eb]/30",
-    hoverBorder: "hover:border-blue-200",
+    iconBg: "bg-slate-50",
+    iconColor: "text-slate-600",
+    stripe: "from-slate-500 to-slate-500/30",
+    hoverBorder: "hover:border-slate-200",
   },
   {
     icon: ShieldCheck,

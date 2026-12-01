@@ -197,6 +197,28 @@ input, textarea, select {
   to   { opacity: 0; }
 }
 
+@keyframes aboutExitUp {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(-50px); }
+}
+@keyframes aboutExitDown {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(50px); }
+}
+@keyframes aboutEnterUp {
+  from { opacity: 0; transform: translateY(60px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes aboutEnterDown {
+  from { opacity: 0; transform: translateY(-60px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.about-exit-up   { animation: aboutExitUp   0.28s ease forwards; pointer-events: none; }
+.about-exit-down { animation: aboutExitDown 0.28s ease forwards; pointer-events: none; }
+.about-enter-up  { animation: aboutEnterUp  0.35s ease forwards; }
+.about-enter-down{ animation: aboutEnterDown 0.35s ease forwards; }
+.about-enter-fade{ animation: fadeIn        0.35s ease forwards; }
+
 @keyframes fadeUpIn {
   from {
     opacity: 0;

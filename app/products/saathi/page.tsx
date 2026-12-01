@@ -4,7 +4,7 @@ import { SaathiContent } from "./content"
 export const metadata: Metadata = {
   title: "SAATHI | Delhi Public Transport AI Assistant | Carnot Research",
   description:
-    "SAATHI is an award-winning multilingual AI assistant for Delhi public transport. Plan metro and bus journeys, check fares, timings, and get emergency help by voice or text in English, Hindi, or any regional language.",
+    "SAATHI helps Delhi commuters plan multimodal journeys, check fares and scheduled service information, and access emergency helpline information through text or voice in supported languages.",
   keywords: [
     "SAATHI AI",
     "Delhi public transport assistant",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SAATHI – Delhi Public Transport AI Assistant",
     description:
-      "Award-winning multilingual AI for Delhi commuters. Plan journeys, check fares and timings, and get emergency help by voice or text in any language.",
+      "SAATHI helps Delhi commuters plan multimodal journeys, check fares and scheduled service information, and access emergency helpline information through text or voice in supported languages.",
     url: "https://carnotresearch.com/products/saathi",
   },
   alternates: { canonical: "https://carnotresearch.com/products/saathi" },
@@ -32,7 +32,7 @@ const softwareSchema = {
   applicationSubCategory: "PublicTransportAssistant",
   operatingSystem: "Web, Android, iOS",
   description:
-    "Award-winning multilingual AI assistant for Delhi public transport. Plan metro and bus journeys, check fares and timings, and get emergency help by voice or text in 22+ languages including Hindi and Indic languages.",
+    "SAATHI helps Delhi commuters plan multimodal journeys, check fares and scheduled service information, and access emergency helpline information through text or voice in supported languages.",
   url: "https://carnotresearch.com/products/saathi",
   award: "JICA–BCG–FITT IIT Delhi Transport Stack Open Innovation Challenge Winner 2025",
   mainEntityOfPage: {
@@ -40,11 +40,11 @@ const softwareSchema = {
     "@id": "https://carnotresearch.com/products/saathi",
   },
   featureList: [
-    "Journey planning via metro, bus & multi-modal routes",
+    "Journey planning via metro, bus & multimodal routes",
     "Metro station info: accessibility, facilities and timings",
     "Bus and metro fares, cards, and schedule queries",
     "Voice messages: ask by speaking, receive audio responses",
-    "22+ Indian and foreign language support",
+    "Interaction in supported languages",
     "Emergency helpline access and lost-and-found assistance",
   ],
   provider: {
